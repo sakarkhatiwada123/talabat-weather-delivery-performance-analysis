@@ -72,7 +72,7 @@ The analysis combines SQL, Python, PostgreSQL, and Power BI to transform raw dat
 <img width="1327" height="745" alt="image" src="https://github.com/user-attachments/assets/33c54a9c-3b56-4a14-9e8f-1effda816855" />
 
 
-<h3>2. Restaurant Analysis</h3>
+<h3>2. Vendor Insights </h3>
 <ul>
     <li>Restaurant-level order performance.</li>
     <li>Delivery time analysis.</li>
@@ -89,7 +89,7 @@ The analysis combines SQL, Python, PostgreSQL, and Power BI to transform raw dat
 </ul>
 <img width="1325" height="741" alt="image" src="https://github.com/user-attachments/assets/3685049d-3aec-4fd0-a5e9-2d7e6abb3aef" />
 
-<h3>4. Weather Analysis</h3>
+<h3>4. Weather Insights</h3>
 <ul>
     <li>Weather conditions and delivery performance.</li>
     <li>Analysis of delivery patterns across weather conditions.</li>
